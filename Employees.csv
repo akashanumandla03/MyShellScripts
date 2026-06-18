@@ -1,0 +1,10 @@
+#!/bin/bash
+#Author: Akash Anumandla
+#Date: 06/15/2026
+#Description: This script reads the Employees.csv file and prints the names of employees who are using this machine.
+#!/bin/bash
+
+Employees using this machine:
+Name, Age, Role
+Akash, 26, Windows Admin
+Apurva, 26, Duck Creek Developer
